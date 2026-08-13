@@ -1,0 +1,49 @@
+/* 表示欄・外枠のスタイル指定 */
+.calculator-container {
+  width: fit-content;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: whitesmoke;
+  border: 1px solid gray;
+  text-align: center;
+}
+
+.calculator-container h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.display {
+  background-color: white;
+  border: 1px solid gray;
+  padding: 8px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  text-align: center;
+  min-height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ボタンのグリッドレイアウト設定 */
+.button-grid {
+  display: grid; 
+  grid-template-columns: repeat(4, 60px); /* 列の定義: 4列、各列の幅60px */
+  gap: 8px; /* グリッド間の隙間 */
+  justify-content: center;
+}
+
+/* ボタン要素（共通） */
+button {
+  height: 50px;
+  font-size: 18px;
+  background-color: lightblue;
+  border: 1px solid #999;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
